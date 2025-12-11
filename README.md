@@ -1,4 +1,4 @@
-An official code for paper "Synergistic Deep Graph Clustering Network".
+An official code for paper "SynC: Synergistic Boosting of Structure and Representation for Deep Graph Clustering" accepted by TNNLS.
 
 ## Reproducibility
 
@@ -62,6 +62,7 @@ python main.py -P -M pretrain_tigae_for_sync -D acm -LS 1 -S 325
 | CORA      | 78.58±0.38 | 58.13±0.52 | 57.90±1.06 | 77.65±0.30 |
 | AMAP      | 82.48±0.04 | 69.70±0.23 | 65.02±0.11 | 80.69±0.11 |
 | UAT       | 57.33±0.13 | 28.58±0.24 | 26.60±0.17 | 57.34±0.23 |
+| PubMed    | 71.96±0.08 | 31.60±0.17 | 34.66±0.15 | 71.45±0.07 |
 | Wisconsin | 59.64±1.02 | 32.79±1.42 | 26.86±1.30 | 38.19±1.30 |
 | Texas     | 64.37±0.80 | 27.61±1.00 | 32.65±1.91 | 39.49±1.53 |
 
